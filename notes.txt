@@ -1,1 +1,2 @@
 This is my first Git demo.
+Now I added a second line.
